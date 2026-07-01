@@ -133,9 +133,6 @@ These insights can support:
 
 The scraper successfully collected product information and generated structured datasets for market analysis.
 
-### 🛍️ Scraped Products
-
-![Products](screenshots/Products_Table.png)
 
 ---
 
