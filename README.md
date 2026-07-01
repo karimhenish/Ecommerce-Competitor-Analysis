@@ -112,21 +112,16 @@ These insights can support:
 
 ## 📸 Screenshots
 
-### Data Collection
-
-![Scraper](Screenshoots/scraper.png)
-
----
 
 ### CSV Output
 
-![CSV](Screenshoots/csv_output.png)
+![CSV](Screenshoots/CSV_Output.png)
 
 ---
 
 ### Pricing Analysis
 
-![Analysis](Screenshoots/analysis.png)
+![Analysis](Screenshoots/Products_Table.png)
 
 ---
 
